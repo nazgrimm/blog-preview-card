@@ -21,8 +21,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution at GitHub Repository](https://github.com/nazgrimm/blog-preview-card)
+- Live Site URL: [Live Site with GitHub](https://nazgrimm.github.io/blog-preview-card)
 
 ## My process
 
@@ -39,9 +39,9 @@ With this challenge, I learned quite a bit about CSS. Writing and structuring HT
 
 ### AI Collaboration
 
-What tools: Claude (claude.ai), I used the AGENTS.md that Frontend Mentor provide.
-How: Step-by-step guide without direct code, with progressive hints.
-What worked: learning by thinking things through, not by copying. What didn't: sometimes I just wanted the quick answer 😄
+- What tools: Claude (claude.ai), I used the AGENTS.md that Frontend Mentor provide.
+- How: Step-by-step guide without direct code, with progressive hints.
+- What worked: learning by thinking things through, not by copying. What didn't: sometimes I just wanted the quick answer 😄
 
 ## Author
 
